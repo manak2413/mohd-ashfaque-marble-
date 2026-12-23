@@ -1,0 +1,68 @@
+SHREE MARBLE TEMPLES - EASY EDIT GUIDE
+======================================
+
+Open index.html in any browser (double click). No install needed.
+
+FILES
+  index.html                 Home (location is at the bottom of this page only)
+  about.html                 About
+  big-temple-carving.html    Category 1
+  outdoor-temples.html       Category 2
+  home-temples.html          Category 3
+  marble-inlay-work.html     Category 4
+  marble-gates.html          Category 5
+  marble-tables.html         Category 6
+  handicrafts.html           Category 7
+  blog.html                  Blog (all articles on one page)
+  contact.html               Contact + enquiry form
+  css/style.css              All colours and design (colours are at the top)
+  js/main.js                 WhatsApp number and shop timings are at the top
+  image/                     All pictures (replace a file, keep the same name)
+
+HOW TO CHANGE AN IMAGE
+  Option 1: put your photo in the "image" folder with the SAME file name as the old one.
+  Option 2: open the html file, find src="image/xxx.jpg" and write your file name.
+
+  Main pictures:
+    image/hero.jpg            Home big top picture
+    image/shop.jpg            Shop photo in the Location section (bottom of home)
+    image/footer.jpg          Footer background
+    image/about.jpg           About picture
+    image/cat-<name>.jpg      Category card pictures (home page)
+    image/hero-<name>.jpg     Top picture of each category page
+    image/products/<category>/1.jpg ... 16.jpg   The 16 product pictures of each category
+    image/blog-1.jpg ... 5.jpg                    Blog pictures
+    image/gallery-1.jpg ... 6.jpg                 Home gallery
+
+HOW TO CHANGE TEXT
+  Open the .html file in Notepad / VS Code and change the words between tags.
+
+HOW TO ADD ONE MORE PRODUCT CARD
+  Open a category page, copy one whole  <div class="card"> ... </div>  block,
+  paste it below the last one and change the image name, title and text.
+
+CHANGE THESE ON EVERY PAGE (use Find & Replace in VS Code, "Replace in all files")
+  +91 98765 43210     -> your phone number (shown)
+  +919876543210       -> your phone number (for call link, no spaces)
+  919876543210        -> your WhatsApp number (also change it at the top of js/main.js)
+  hello@example.com   -> your email
+  Marble Market, Kishangarh  -> your shop address
+  https://www.example.com    -> your real website address
+  Mon-Sat 9:30 AM - 7:00 PM  -> your timing   (also change HOURS at the top of js/main.js)
+
+SOCIAL LINKS
+  Search for  https://www.instagram.com/  and replace with your page link.
+  Same for facebook.com, youtube.com and linkedin.com.
+
+VIDEO
+  Not used on the pages now. Put videos in the "video" folder if you want to add later.
+
+
+MOHD. ASHFAQUE MARBLE ARTS PVT. LTD. CUSTOMIZATION
+- Brand monogram: "MA" in the existing logo-mark area. No separate logo image was supplied.
+- Primary contact / WhatsApp: +91 98290 78692 (Ashfaque Bhai)
+- Secondary contact: +91 96364 27681 (Nadeem Bhai)
+- Location text: Makrana, Rajasthan, India (street address was not supplied).
+- The home page includes the 11 notable projects and volumes supplied by the company.
+- Before publishing, replace the domain placeholder values in sitemap.xml and add the actual canonical domain to each page once the domain name is known.
+- No company email, street address, opening hours, social profiles or original logo artwork were supplied; do not publish invented details.
